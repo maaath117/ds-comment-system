@@ -1,0 +1,8 @@
+*.exe
+*.o
+/comments/comment_system
+/test_memory
+comments.txt
+comments.txt.tmp
+comments.txt.bak
+__pycache__/
